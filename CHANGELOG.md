@@ -2,6 +2,11 @@
 
 All notable repository-level changes are documented here.
 
+## [Unreleased]
+
+### Added
+- `figueira-creative-routing`: routing row for `reanimate` (clone and verify animations frame by frame), pinned to reviewed revision `3f7a55a`. Installer and Gateway `need=animation_reverse_engineering` live in `tuco-gui/figueira-marketing-automation` (PR #40).
+
 ## [0.6.0] - 2026-09-20
 
 ### Changed
